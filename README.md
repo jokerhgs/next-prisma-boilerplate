@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Boilerplate
+
+Welcome to the **Next.js Boilerplate**—a comprehensive foundation designed to accelerate web application development with best-in-class technologies, robust defaults, and industry best practices.
+
+---
+
+## Overview
+
+This boilerplate integrates a range of modern tools to support high-quality, scalable web development:
+
+- **Next.js** – Advanced React framework supporting SSR, static site generation, and flexible routing.
+- **React 19** – Build performant and feature-rich user interfaces.
+- **TypeScript** – Ensures type safety and improved code maintainability.
+- **Prisma** – Type-safe ORM for seamless and secure database access.
+- **Tailwind CSS** – Utility-first framework for efficient and consistent UI styling.
+- **Zod** – TypeScript-friendly schema validation for robust data handling.
+- **React Hook Form** – Optimized form handling and validation.
+- **Zustand** – Minimal, scalable state management library for React.
+- **ESLint** – Enforces coding standards and reduces the risk of errors.
+- **Prettier** – Ensures automatic code formatting for consistency across the codebase.
+
+---
 
 ## Getting Started
 
-First, run the development server:
+To set up the project, follow these steps:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. **Install Dependencies**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+   ```bash
+   pnpm install
+   ```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+2. **Start the Development Server**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+   ```bash
+   pnpm dev
+   ```
 
-## Learn More
+3. **Begin Development**
+   - Edit files within the `pages/` or `app/` directories.
+   - Add new components as needed.
+   - Enjoy real-time updates via hot reloading.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
